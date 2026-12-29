@@ -517,6 +517,13 @@
   .project-card:hover::after { opacity: 1; }
   .project-card.featured { border-color: rgba(0,245,196,.3); grid-column: 1 / -1; }
   .project-card.featured { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+  /* Keep the flagship product prominent and make the remaining projects compact. */
+  .project-card:not(.featured) { padding: 1.25rem; }
+  .project-card:not(.featured) .project-name { font-size: 1.05rem; margin-bottom: .55rem; }
+  .project-card:not(.featured) .project-desc { font-size: .72rem; line-height: 1.65; margin-bottom: .9rem; }
+  .project-card:not(.featured) .project-tags { gap: .35rem; margin-bottom: .9rem; }
+  .project-card:not(.featured) .tag { font-size: .55rem; padding: .18rem .5rem; }
+  .project-card:not(.featured) .project-features { margin: .4rem 0 .8rem; padding-left: 1.1rem; font-size: .68rem; line-height: 1.6; }
 
   .featured-badge {
     display: inline-flex; align-items: center; gap: .5rem;
@@ -1253,7 +1260,43 @@
   <div class="projects-grid">
     <div class="project-card featured reveal">
       <div>
-        <div class="featured-badge">Featured Project</div>
+        <div class="featured-badge">Live Product · Android App</div>
+        <div class="project-name">📦 VyapaarFlow – Business Management App</div>
+        <div class="project-desc">
+          An Android billing and inventory management application built for Indian
+          retailers and small businesses. VyapaarFlow helps shop owners create GST
+          and non-GST invoices, manage stock and customers, track outstanding dues,
+          and keep daily billing organised — including when internet access is unavailable.
+        </div>
+        <div class="project-tags">
+          <span class="tag">React Native</span>
+          <span class="tag">Expo</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Android</span>
+          <span class="tag">Vercel</span>
+        </div>
+        <div class="project-links">
+          <a href="https://vyaaparflow.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Landing Page →</a>
+          <a href="https://vyaaparflow.vercel.app/VyapaarFlow-arm64.apk" target="_blank" rel="noopener noreferrer" class="project-link">Download APK →</a>
+        </div>
+      </div>
+      <div>
+        <ul class="project-features">
+          <li>GST and non-GST invoice generation</li>
+          <li>Inventory and low-stock tracking</li>
+          <li>Customer records and management</li>
+          <li>Barcode scanning for faster billing</li>
+          <li>PDF invoices ready to share</li>
+          <li>Udhar and outstanding balance tracking</li>
+          <li>Offline billing support</li>
+          <li>Android APK distribution through the product website</li>
+        </ul>
+      </div>
+    </div>
+
+
+    <div class="project-card reveal">
+      <div>
         <div class="project-name">🚨 SafeZone Web App</div>
         <div class="project-desc">A responsive emergency safety web application with SOS alerts, real-time location sharing, and emergency contact management. Designed for quick access to help across all devices.</div>
         <div class="project-tags">
@@ -1279,36 +1322,8 @@
       </div>
     </div>
 
-    <div class="project-card reveal">
-      <div class="project-name">🧒 Child Labour Awareness</div>
-      <div class="project-desc">Responsive social awareness website promoting information on child labour issues. Clean UI with structured sections, smooth navigation, and cross-device compatibility.</div>
-      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-      <div style="font-size:.65rem;color:var(--muted);margin-bottom:1rem;letter-spacing:.1em;">2025 – PRESENT</div>
-      <div class="project-links">
-        <a href="https://childlabour.vercel.app" target="_blank" class="project-link">Live →</a>
-        <a href="https://github.com/bansalayush475?tab=repositories" target="_blank" class="project-link">Code →</a>
-      </div>
-    </div>
 
-    <div class="project-card reveal reveal-delay-1">
-      <div class="project-name">🖩 Calculator App</div>
-      <div class="project-desc">Java-based calculator performing arithmetic operations with robust input validation, error handling, and clean OOP structure.</div>
-      <div class="project-tags"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Logic</span></div>
-      <div style="font-size:.65rem;color:var(--muted);margin-bottom:1rem;letter-spacing:.1em;">2024 – PRESENT</div>
-      <div class="project-links">
-        <a href="https://github.com/bansalayush475?tab=repositories" target="_blank" class="project-link">View Code →</a>
-      </div>
-    </div>
 
-    <div class="project-card reveal reveal-delay-2">
-      <div class="project-name">🎮 Tic-Tac-Toe Game</div>
-      <div class="project-desc">Two-player Tic-Tac-Toe in Java with core game logic, turn-based gameplay, win-condition validation, and input error handling.</div>
-      <div class="project-tags"><span class="tag">Java</span><span class="tag">Game Logic</span><span class="tag">Algorithms</span></div>
-      <div style="font-size:.65rem;color:var(--muted);margin-bottom:1rem;letter-spacing:.1em;">2024 – PRESENT</div>
-      <div class="project-links">
-        <a href="https://github.com/bansalayush475?tab=repositories" target="_blank" class="project-link">View Code →</a>
-      </div>
-    </div>
   </div>
 </section>
 
